@@ -8,29 +8,8 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-//@RequestMapping
-//@RestController
-//public class JournalEntryController {
-//    private Map<Long, JournalEntry> journalEntryMap = new HashMap<>();
-//
-//    @GetMapping("/getAllRecords")
-//    public List<JournalEntry> getAllData(){
-//        return new ArrayList<>(journalEntryMap.values());
-//    }
-//
-//    @GetMapping("/getSingleRecord/{id}")
-//    public JournalEntry getSingleRecord(@PathVariable Long id){
-//        return journalEntryMap.get(id);
-//    }
-//
-//    @PostMapping("/postRecord")
-//    public postRecord(JournalEntry value){
-//        return journalEntryMap.put(value.getId(), );
-//    }
-//}
-
+@RequestMapping("journal")
 @RestController
-@RequestMapping("/journal")
 public class JournalEntryController {
 
     private Map<Long, JournalEntry> journalEntryMap = new HashMap();
